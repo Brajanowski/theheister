@@ -1,0 +1,8 @@
+{
+    "cmd_prefix": "mb ",
+    "currency_symbol": "💰",
+    "start_heist_delay_seconds": 10,
+    "collect_amount": 100,
+    "collect_delay_seconds": 86400,
+    "daily_trivia_reward_money": 500
+}
