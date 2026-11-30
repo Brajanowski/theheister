@@ -3,7 +3,7 @@ Discord Bot written in golang with main focus for co-op heists.
 I wouldn't use this for a huge discord servers because code quality is poor.
 I've created this bot mainly for me and my friends to use in our small discord server.
 
-I don't know if I will if I will make some improvements - probably not but we will see.
+I don't know if I will develop this further - probably not but we will see.
 
 ## Features
 
